@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Maria Eduarda Weber — Software Engineer na HOS Sistemas, desenvolvedora full stack" />
+  <img src="./assets/header.svg" width="100%" alt="Maria Eduarda Weber — Software Engineer at HOS Sistemas, full stack developer" />
 </p>
 
 <p align="center">
@@ -13,17 +13,17 @@
 <h3 align="center">Sobre mim</h3>
 
 <p align="center">
-  Desenvolvo aplicações web de ponta a ponta, do banco de dados à interface.<br />
-  Gosto de código simples e bem organizado, e de transformar ideias em produtos que as pessoas realmente usam.
+  I develop end-to-end web applications, from the database to the interface.<br />
+  I value simple, well-organized code, and I enjoy turning ideas into products that people actually use.
 </p>
 
 <p align="center">
-  💼 Software Engineer na <b>HOS Sistemas</b> &nbsp;·&nbsp; 🌱 estudando <b>cloud</b> &nbsp;·&nbsp; 🎯 foco em <b>full stack</b>
+  💼 Software Engineer at <b>HOS Sistemas</b> &nbsp;·&nbsp; 🌱 studying <b>cloud</b> &nbsp;·&nbsp; 🎯 focus on <b>full stack</b>
 </p>
 
 <br />
 
-<h3 align="center">Ferramentas que uso hoje</h3>
+<h3 align="center">Features I use today</h3>
 
 <p align="center">
   <sub><b>FRONT-END</b></sub><br />
@@ -31,18 +31,18 @@
 </p>
 
 <p align="center">
-  <sub><b>BACK-END E BANCO DE DADOS</b></sub><br />
+  <sub><b>BACK-END AND DATABASE</b></sub><br />
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,supabase" height="48" alt="PHP, Laravel, MySQL, Supabase" />
 </p>
 
 <p align="center">
-  <sub><b>DIA A DIA</b></sub><br />
+  <sub><b>Daty-to-day</b></sub><br />
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" height="48" alt="Git, GitHub, Docker, VS Code" />
 </p>
 
 <br />
 
-<h3 align="center">Estudando no momento</h3>
+<h3 align="center">Studying in this moment</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,py,go" height="48" alt="AWS, Python, Go" />
