@@ -71,6 +71,6 @@
 
   <!-- subtítulo -->
   <g class="rise d3">
-    <text x="500" y="254" text-anchor="middle" class="mono" font-size="24" fill="#cfc3d8"><tspan fill="#ff7ab8">&gt;</tspan> full stack developer<tspan class="cursor" fill="#ff7ab8">_</tspan></text>
+    <text x="500" y="254" text-anchor="middle" class="mono" font-size="24" fill="#cfc3d8"><tspan fill="#ff7ab8">&gt;</tspan>full stack developer<tspan class="cursor" fill="#ff7ab8">_</tspan></text>
   </g>
 </svg>
