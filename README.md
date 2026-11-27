@@ -10,7 +10,7 @@
 
 <br />
 
-<h3 align="center">Sobre mim</h3>
+<h3 align="center">About me</h3>
 
 <p align="center">
   I develop end-to-end web applications, from the database to the interface.<br />
